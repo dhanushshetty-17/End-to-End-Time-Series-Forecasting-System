@@ -62,9 +62,4 @@ You can view the Swagger UI documentation at `http://localhost:8000/docs`.
 }
 ```
 
-## Screenshots Placeholders
 
-- *[Insert Actual vs Predicted Plot here]*
-- *[Insert Trend Analysis here]*
-- *[Insert Seasonal Decomposition here]*
-- *[Insert Future Forecast Plot here]*
