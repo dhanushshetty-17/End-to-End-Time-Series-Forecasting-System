@@ -1,0 +1,303 @@
+Model Evaluation Report
+========================
+
+State: Alabama
+        RMSE          MAE      MAPE   Model   State
+7.884736e+07 6.607866e+07 32.735769  SARIMA Alabama
+8.895328e+06 7.955550e+06  4.076959 Prophet Alabama
+1.171625e+06 9.323157e+05  0.474259 XGBoost Alabama
+5.224306e+06 4.055465e+06  2.062347    LSTM Alabama
+
+State: Arizona
+        RMSE          MAE      MAPE   Model   State
+5.435187e+07 4.377229e+07 20.232151  SARIMA Arizona
+6.173240e+06 4.881724e+06  2.357404 Prophet Arizona
+2.460324e+06 1.720211e+06  0.806579 XGBoost Arizona
+7.159131e+06 5.667256e+06  2.756399    LSTM Arizona
+
+State: Arkansas
+        RMSE          MAE      MAPE   Model    State
+5.762839e+07 4.880395e+07 45.514380  SARIMA Arkansas
+4.250968e+06 3.513848e+06  3.427426 Prophet Arkansas
+7.153400e+05 5.758093e+05  0.550023 XGBoost Arkansas
+3.592602e+06 2.766173e+06  2.663876    LSTM Arkansas
+
+State: California
+        RMSE          MAE     MAPE   Model      State
+8.479659e+07 6.061692e+07 7.208227  SARIMA California
+2.114138e+07 1.579409e+07 1.926053 Prophet California
+5.838780e+06 4.542812e+06 0.553307 XGBoost California
+3.026587e+07 2.351192e+07 2.909913    LSTM California
+
+State: Colorado
+        RMSE          MAE      MAPE   Model    State
+8.489554e+07 7.288060e+07 42.980769  SARIMA Colorado
+4.429545e+06 3.570254e+06  2.111238 Prophet Colorado
+1.098822e+06 8.626717e+05  0.512687 XGBoost Colorado
+4.383452e+06 3.223626e+06  1.949701    LSTM Colorado
+
+State: Connecticut
+        RMSE          MAE      MAPE   Model       State
+2.306906e+07 1.996391e+07 22.894941  SARIMA Connecticut
+3.040482e+06 2.496245e+06  2.933171 Prophet Connecticut
+7.284706e+05 5.614284e+05  0.645830 XGBoost Connecticut
+3.040503e+06 2.195810e+06  2.578762    LSTM Connecticut
+
+State: Florida
+        RMSE          MAE     MAPE   Model   State
+6.439841e+07 4.735974e+07 6.340192  SARIMA Florida
+1.606853e+07 1.227143e+07 1.720243 Prophet Florida
+1.464287e+07 8.561049e+06 1.139988 XGBoost Florida
+2.184231e+07 1.595059e+07 2.239614    LSTM Florida
+
+State: Georgia
+        RMSE          MAE      MAPE   Model   State
+1.156518e+08 9.560855e+07 25.449273  SARIMA Georgia
+1.261630e+07 1.099157e+07  3.025447 Prophet Georgia
+2.522891e+06 1.943843e+06  0.529399 XGBoost Georgia
+1.250322e+07 1.001401e+07  2.743153    LSTM Georgia
+
+State: Illinois
+        RMSE          MAE     MAPE   Model    State
+1.889844e+07 1.533837e+07 5.150787  SARIMA Illinois
+1.075229e+07 8.690452e+06 2.906299 Prophet Illinois
+2.210508e+06 1.667131e+06 0.542109 XGBoost Illinois
+9.269557e+06 7.052142e+06 2.313304    LSTM Illinois
+
+State: Indiana
+        RMSE          MAE      MAPE   Model   State
+4.267790e+07 3.510951e+07 16.075925  SARIMA Indiana
+6.335318e+06 4.671472e+06  2.240373 Prophet Indiana
+1.618720e+06 1.274366e+06  0.601187 XGBoost Indiana
+7.850690e+06 5.446544e+06  2.588664    LSTM Indiana
+
+State: Iowa
+        RMSE          MAE      MAPE   Model State
+2.393096e+07 1.955433e+07 17.271155  SARIMA  Iowa
+2.229416e+06 1.734563e+06  1.568863 Prophet  Iowa
+6.253043e+05 5.196041e+05  0.469142 XGBoost  Iowa
+3.448211e+06 2.915953e+06  2.662183    LSTM  Iowa
+
+State: Kansas
+        RMSE          MAE      MAPE   Model  State
+2.211352e+07 1.854027e+07 20.918524  SARIMA Kansas
+1.969220e+06 1.619067e+06  1.871397 Prophet Kansas
+5.324507e+05 4.390546e+05  0.504768 XGBoost Kansas
+1.950370e+06 1.432829e+06  1.669252    LSTM Kansas
+
+State: Kentucky
+        RMSE          MAE      MAPE   Model    State
+6.065234e+07 5.076911e+07 30.037450  SARIMA Kentucky
+7.802673e+06 6.788649e+06  4.172207 Prophet Kentucky
+1.029129e+06 8.377927e+05  0.508477 XGBoost Kentucky
+4.359431e+06 2.811719e+06  1.727991    LSTM Kentucky
+
+State: Louisiana
+        RMSE          MAE      MAPE   Model     State
+8.525999e+07 7.121620e+07 40.704674  SARIMA Louisiana
+1.101761e+07 9.953912e+06  5.904462 Prophet Louisiana
+1.775995e+06 1.291811e+06  0.738697 XGBoost Louisiana
+6.033251e+06 4.822171e+06  2.836026    LSTM Louisiana
+
+State: Maine
+        RMSE          MAE      MAPE   Model State
+2.981814e+07 2.567250e+07 56.079932  SARIMA Maine
+1.863629e+06 1.525992e+06  3.325974 Prophet Maine
+3.405505e+05 2.825701e+05  0.627488 XGBoost Maine
+1.049118e+06 7.190342e+05  1.611906    LSTM Maine
+
+State: Maryland
+        RMSE          MAE      MAPE   Model    State
+5.357846e+07 4.556963e+07 28.655793  SARIMA Maryland
+5.423350e+06 4.471565e+06  2.896212 Prophet Maryland
+1.160295e+06 8.335238e+05  0.528192 XGBoost Maryland
+5.319189e+06 3.872489e+06  2.493832    LSTM Maryland
+
+State: Massachusetts
+        RMSE          MAE      MAPE   Model         State
+8.108917e+07 7.031210e+07 39.559129  SARIMA Massachusetts
+5.111863e+06 4.082999e+06  2.320708 Prophet Massachusetts
+1.480996e+06 1.160322e+06  0.661673 XGBoost Massachusetts
+6.937927e+06 4.747469e+06  2.729514    LSTM Massachusetts
+
+State: Michigan
+        RMSE          MAE     MAPE   Model    State
+1.077699e+07 9.065988e+06 3.231493  SARIMA Michigan
+8.094870e+06 6.229747e+06 2.250933 Prophet Michigan
+2.047090e+06 1.506412e+06 0.532039 XGBoost Michigan
+9.323779e+06 6.073496e+06 2.192402    LSTM Michigan
+
+State: Minnesota
+        RMSE          MAE      MAPE   Model     State
+2.748438e+07 2.290674e+07 14.991459  SARIMA Minnesota
+4.111986e+06 3.254666e+06  2.134373 Prophet Minnesota
+1.082761e+06 8.172225e+05  0.539972 XGBoost Minnesota
+5.063104e+06 4.102065e+06  2.762892    LSTM Minnesota
+
+State: Mississippi
+        RMSE          MAE      MAPE   Model       State
+7.151766e+07 6.081677e+07 50.151231  SARIMA Mississippi
+3.268451e+07 2.860915e+07 23.992453 Prophet Mississippi
+9.442457e+05 6.687640e+05  0.561344 XGBoost Mississippi
+3.700528e+06 2.812284e+06  2.386780    LSTM Mississippi
+
+State: Missouri
+        RMSE          MAE      MAPE   Model    State
+8.175263e+07 6.939413e+07 36.149637  SARIMA Missouri
+4.181153e+06 3.192748e+06  1.725102 Prophet Missouri
+1.114753e+06 8.707552e+05  0.462947 XGBoost Missouri
+6.254734e+06 4.626406e+06  2.485784    LSTM Missouri
+
+State: Nebraska
+        RMSE          MAE      MAPE   Model    State
+1.653347e+07 1.380755e+07 22.685232  SARIMA Nebraska
+1.389335e+07 1.209013e+07 20.343547 Prophet Nebraska
+4.370141e+05 3.526644e+05  0.591238 XGBoost Nebraska
+2.222387e+06 1.694127e+06  2.904132    LSTM Nebraska
+
+State: Nevada
+        RMSE          MAE      MAPE   Model  State
+4.656491e+07 3.855864e+07 38.997647  SARIMA Nevada
+2.281161e+06 1.699900e+06  1.747049 Prophet Nevada
+8.755213e+05 7.168485e+05  0.747155 XGBoost Nevada
+4.034844e+06 3.396297e+06  3.550291    LSTM Nevada
+
+State: New Hampshire
+        RMSE          MAE      MAPE   Model         State
+1.776447e+07 1.515559e+07 28.026794  SARIMA New Hampshire
+1.686788e+06 1.345269e+06  2.475405 Prophet New Hampshire
+4.454220e+05 3.238185e+05  0.599742 XGBoost New Hampshire
+1.549753e+06 1.036445e+06  1.961030    LSTM New Hampshire
+
+State: New Mexico
+        RMSE          MAE      MAPE   Model      State
+3.108494e+07 2.621019e+07 37.099433  SARIMA New Mexico
+2.022805e+06 1.641347e+06  2.390407 Prophet New Mexico
+5.408597e+05 4.369739e+05  0.628644 XGBoost New Mexico
+2.416131e+06 1.863036e+06  2.742634    LSTM New Mexico
+
+State: New York
+        RMSE          MAE      MAPE   Model    State
+6.571178e+07 5.517789e+07 12.979700  SARIMA New York
+1.103479e+07 8.640364e+06  2.039251 Prophet New York
+3.213106e+06 2.529820e+06  0.605333 XGBoost New York
+1.610078e+07 1.203042e+07  2.905459    LSTM New York
+
+State: North Carolina
+        RMSE          MAE      MAPE   Model          State
+7.847050e+07 6.338054e+07 18.007690  SARIMA North Carolina
+9.225148e+06 7.955319e+06  2.336181 Prophet North Carolina
+1.906767e+06 1.544289e+06  0.450742 XGBoost North Carolina
+9.841966e+06 8.014498e+06  2.350472    LSTM North Carolina
+
+State: Ohio
+        RMSE          MAE      MAPE   Model State
+6.148490e+07 5.001293e+07 13.663135  SARIMA  Ohio
+9.935767e+06 7.899198e+06  2.241010 Prophet  Ohio
+2.030823e+06 1.666134e+06  0.464603 XGBoost  Ohio
+1.087241e+07 8.442966e+06  2.387092    LSTM  Ohio
+
+State: Oklahoma
+        RMSE          MAE      MAPE   Model    State
+5.931124e+07 5.074122e+07 35.796588  SARIMA Oklahoma
+4.501964e+06 3.640445e+06  2.652871 Prophet Oklahoma
+9.547194e+05 8.013803e+05  0.578005 XGBoost Oklahoma
+2.977098e+06 2.152134e+06  1.560858    LSTM Oklahoma
+
+State: Oregon
+        RMSE          MAE      MAPE   Model  State
+2.865139e+07 2.370112e+07 21.264380  SARIMA Oregon
+2.667298e+06 2.121640e+06  1.923775 Prophet Oregon
+5.884516e+05 4.653128e+05  0.424878 XGBoost Oregon
+2.865223e+06 2.198250e+06  2.045290    LSTM Oregon
+
+State: Pennsylvania
+        RMSE          MAE      MAPE   Model        State
+6.936184e+07 5.801701e+07 16.314993  SARIMA Pennsylvania
+9.921353e+06 7.637115e+06  2.214210 Prophet Pennsylvania
+2.308241e+06 1.826204e+06  0.522425 XGBoost Pennsylvania
+1.231577e+07 9.882741e+06  2.840938    LSTM Pennsylvania
+
+State: Rhode Island
+        RMSE          MAE      MAPE   Model        State
+7.451266e+06 6.479558e+06 25.139198  SARIMA Rhode Island
+7.123650e+05 5.902321e+05  2.286347 Prophet Rhode Island
+2.293965e+05 1.780929e+05  0.696949 XGBoost Rhode Island
+8.492213e+05 6.058412e+05  2.425282    LSTM Rhode Island
+
+State: South Carolina
+        RMSE          MAE      MAPE   Model          State
+1.109672e+08 9.391687e+07 49.224486  SARIMA South Carolina
+6.643724e+06 5.925184e+06  3.203873 Prophet South Carolina
+1.220663e+06 9.843438e+05  0.528281 XGBoost South Carolina
+5.236328e+06 4.182917e+06  2.262924    LSTM South Carolina
+
+State: South Dakota
+        RMSE          MAE      MAPE   Model        State
+1.330900e+07 1.130054e+07 40.398548  SARIMA South Dakota
+6.033905e+05 4.905524e+05  1.814108 Prophet South Dakota
+2.075281e+05 1.724700e+05  0.624354 XGBoost South Dakota
+8.057540e+05 6.559069e+05  2.428852    LSTM South Dakota
+
+State: Tennessee
+        RMSE          MAE      MAPE   Model     State
+1.019216e+08 8.583544e+07 33.626036  SARIMA Tennessee
+6.864390e+06 5.679578e+06  2.306410 Prophet Tennessee
+1.798272e+06 1.427437e+06  0.579616 XGBoost Tennessee
+5.646672e+06 4.334700e+06  1.754598    LSTM Tennessee
+
+State: Texas
+        RMSE          MAE      MAPE   Model State
+3.964738e+08 3.331653e+08 37.885727  SARIMA Texas
+3.164001e+07 2.772878e+07  3.264550 Prophet Texas
+5.849820e+06 4.604670e+06  0.530103 XGBoost Texas
+2.393724e+07 1.760601e+07  2.061767    LSTM Texas
+
+State: Utah
+        RMSE          MAE      MAPE   Model State
+2.652814e+07 2.208300e+07 27.006709  SARIMA  Utah
+2.585606e+06 2.034485e+06  2.503218 Prophet  Utah
+6.566135e+05 5.412493e+05  0.675486 XGBoost  Utah
+2.148430e+06 1.527494e+06  1.944377    LSTM  Utah
+
+State: Vermont
+        RMSE          MAE      MAPE   Model   State
+6.533483e+06 5.663196e+06 31.602530  SARIMA Vermont
+6.778317e+05 5.846114e+05  3.252565 Prophet Vermont
+1.246602e+05 9.673670e+04  0.541408 XGBoost Vermont
+4.921119e+05 4.014145e+05  2.285235    LSTM Vermont
+
+State: Virginia
+        RMSE          MAE      MAPE   Model    State
+4.956219e+07 3.990008e+07 13.955212  SARIMA Virginia
+6.328869e+06 5.010149e+06  1.828246 Prophet Virginia
+1.559664e+06 1.227011e+06  0.442093 XGBoost Virginia
+7.690202e+06 6.655846e+06  2.402985    LSTM Virginia
+
+State: Washington
+        RMSE          MAE      MAPE   Model      State
+4.238365e+07 3.582032e+07 19.622678  SARIMA Washington
+4.092989e+06 3.386675e+06  1.874861 Prophet Washington
+1.001046e+06 8.010488e+05  0.443013 XGBoost Washington
+5.988176e+06 5.087497e+06  2.881248    LSTM Washington
+
+State: West Virginia
+        RMSE          MAE      MAPE   Model         State
+1.735751e+07 1.457670e+07 20.036112  SARIMA West Virginia
+2.321937e+06 1.813642e+06  2.611935 Prophet West Virginia
+5.293248e+05 4.089310e+05  0.579656 XGBoost West Virginia
+1.747060e+06 1.189872e+06  1.690597    LSTM West Virginia
+
+State: Wisconsin
+        RMSE          MAE      MAPE   Model     State
+3.218999e+07 2.659203e+07 17.232718  SARIMA Wisconsin
+3.516589e+06 2.938031e+06  1.960317 Prophet Wisconsin
+1.052766e+06 8.029726e+05  0.525290 XGBoost Wisconsin
+4.713847e+06 3.166308e+06  2.128630    LSTM Wisconsin
+
+State: Wyoming
+        RMSE          MAE      MAPE   Model   State
+9.912471e+06 8.460966e+06 40.530695  SARIMA Wyoming
+6.920980e+05 5.765329e+05  2.769158 Prophet Wyoming
+1.147162e+05 9.301197e+04  0.452427 XGBoost Wyoming
+3.847336e+05 2.663183e+05  1.310820    LSTM Wyoming

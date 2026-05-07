@@ -1,0 +1,24 @@
+# Virtual Environments
+venv/
+.venv/
+.venv_312/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment Variables
+.env
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Data and Models
+# data/
+# trained_models/
+
+# OS Files
+.DS_Store
+Thumbs.db

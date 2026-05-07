@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Time Series Forecasting</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <div class="header-content">
+                <h1>Sales Forecasting Hub</h1>
+                <p>AI-Powered Predictive Analytics</p>
+            </div>
+            <button id="train-btn" class="glow-btn">Retrain Models</button>
+        </header>
+        
+        <main>
+            <div class="glass-card full-width">
+                <div class="controls">
+                    <label for="state-select">Select Region/State:</label>
+                    <select id="state-select">
+                        <option value="">Loading regions...</option>
+                    </select>
+                </div>
+                <div class="chart-container">
+                    <canvas id="forecastChart"></canvas>
+                </div>
+            </div>
+
+            <div class="glass-card full-width mt-4">
+                <h2>Model Performance Comparison</h2>
+                <div class="table-container">
+                    <table id="model-table">
+                        <thead>
+                            <tr>
+                                <th>State</th>
+                                <th>Best Model</th>
+                                <th>Best RMSE</th>
+                                <th>Training Date</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Table rows will be populated here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="glass-card full-width mt-4" id="all-models-section">
+                <h2>All Models Details: <span id="current-state-label"></span></h2>
+                <div class="table-container">
+                    <table id="all-models-table">
+                        <thead>
+                            <tr>
+                                <th>Model</th>
+                                <th>RMSE</th>
+                                <th>MAE</th>
+                                <th>MAPE</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- All models for selected state -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <div id="toast" class="toast hidden"></div>
+    
+    <script src="/static/script.js"></script>
+</body>
+</html>
